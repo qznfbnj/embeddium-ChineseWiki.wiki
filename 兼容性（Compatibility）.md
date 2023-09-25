@@ -24,10 +24,12 @@ There are, however, some mods that require more invasive patches to accomplish t
 
 * [1.18.2/1.19.2] Effective - 它依赖于注入到原版区块渲染系统中的 Mixin 来知道何时显示粒子。已经有人为该模组[提供](https://github.com/bottomtextdanny/Effective-Forge-/pulls)了修复程序，但该模组自 2022 年 10 月至今再没有更新过。
 
-* [1.20.1] Flywheel - some Create rendering may not function, [workaround available](https://github.com/embeddedt/embeddium/issues/14). This will be fixed by an upcoming Flywheel update. The issue is simply that it hasn't yet updated to work with Sodium 0.5.2.
-
-* [1.20.1] 飞轮 - 机械动力有些地方可能无法正常渲染，[解决方法在这里](https://github.com/embeddedt/embeddium/issues/14)。这个问题很快会通过飞轮更新修复。问题本身就只是它尚未更新到兼容 Sodium 0.5.2 而已。
-
 * [1.20.1] Physics Mod - interacts with Sodium code directly, and therefore broke when Embeddium upgraded to Sodium 0.5.2.
 
 * [1.20.1] 真实物理 - 直接与钠代码交互，因此在 Embeddium 更新到钠 0.5.2 后就出问题了。
+
+## 已过时的不兼容性（Former incompatibilities）
+
+* [1.20.1] Some Create blocks didn't render by default with Rubidium/Embeddium; updating to Create 0.5.1e or newer should resolve this. If you cannot update for some reason, use the workaround [here](https://github.com/embeddedt/embeddium/issues/14) at the cost of degraded performance.
+
+* [1.20.1] 默认情况下，机械动力的某些方块无法使用铷/Embeddium 进行渲染；将机械动力更新到 0.5.1e 或更高版本应该可以解决此问题。如果由于某种原因无法更新，请使用[此处](https://github.com/embeddedt/embeddium/issues/14)的解决方法，代价是性能会下降。
