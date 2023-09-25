@@ -18,7 +18,7 @@ There are, however, some mods that require more invasive patches to accomplish t
 
 * [1.20.1] Snow Real Magic - uses [mixins into Sodium internals](https://github.com/Snownee/SnowRealMagic/tree/1.20-forge/src/main/java/snownee/snow/mixin/sodium).
 
-* [1.20.1] 雪！真实的魔法！⛄ - 使用[注入钠的内部代码的 Mixin](https://github.com/Snownee/SnowRealMagic/tree/1.20-forge/src/main/java/snownee/snow/mixin/sodium)。
+* [1.20.1] 雪！真实的魔法！⛄ - 它使用了[注入钠的内部代码的 Mixin](https://github.com/Snownee/SnowRealMagic/tree/1.20-forge/src/main/java/snownee/snow/mixin/sodium)。
 
 * [1.18.2/1.19.2] Effective - it relies on a mixin into vanilla chunk rendering to know when to display particles. Fixes have already been [provided](https://github.com/bottomtextdanny/Effective-Forge-/pulls) to the mod, but it has not received an update since October 2022.
 
