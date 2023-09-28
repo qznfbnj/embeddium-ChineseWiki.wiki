@@ -16,10 +16,6 @@ There are, however, some mods that require more invasive patches to accomplish t
 
 * [1.20.1] 铷的附属模组 - 在 1.19.2 及之前的版本，这些附属运行正常。在 1.20.1 上有问题，这是因为 Embeddium 升级到了较新版本的 Sodium，你应该寻找这些附属的 Embeddium 版本。例如，[铷 · 扩展](https://legacy.curseforge.com/minecraft/mc-mods/rubidium-extra/files/4740935)（[MC百科](https://www.mcmod.cn/class/7180.html)） 和 [TexTrue的Embeddium视频界面](https://legacy.curseforge.com/minecraft/mc-mods/textrues-embeddium-options)（[MC百科](https://www.mcmod.cn/class/12057.html)）。
 
-* [1.20.1] Snow Real Magic - uses [mixins into Sodium internals](https://github.com/Snownee/SnowRealMagic/tree/1.20-forge/src/main/java/snownee/snow/mixin/sodium).
-
-* [1.20.1] 雪！真实的魔法！⛄ - 它使用了[注入钠的内部代码的 Mixin](https://github.com/Snownee/SnowRealMagic/tree/1.20-forge/src/main/java/snownee/snow/mixin/sodium)。
-
 * [1.18.2/1.19.2] Effective - it relies on a mixin into vanilla chunk rendering to know when to display particles. Fixes have already been [provided](https://github.com/bottomtextdanny/Effective-Forge-/pulls) to the mod, but it has not received an update since October 2022.
 
 * [1.18.2/1.19.2] Effective - 它依赖于注入到原版区块渲染系统中的 Mixin 来知道何时显示粒子。已经有人为该模组[提供](https://github.com/bottomtextdanny/Effective-Forge-/pulls)了修复程序，但该模组自 2022 年 10 月至今再没有更新过。
@@ -29,6 +25,10 @@ There are, however, some mods that require more invasive patches to accomplish t
 * [1.20.1] 真实物理 - 直接与钠代码交互，因此在 Embeddium 更新到钠 0.5.2 后就出问题了。
 
 ## 已过时的不兼容性（Former incompatibilities）
+
+* [1.20.1] Snow Real Magic versions before 9.0.2, as the mod uses mixins into Sodium internals, which will break with updates.
+
+* [1.20.1] 雪！真实的魔法！⛄ 9.0.2 之前的版本，因为该模组使用了注入钠的内部代码的 Mixin，这会随着钠更新代码而出问题。
 
 * [1.20.1] Some Create blocks didn't render by default with Rubidium/Embeddium; updating to Create 0.5.1e or newer should resolve this. If you cannot update for some reason, use the workaround [here](https://github.com/embeddedt/embeddium/issues/14) at the cost of degraded performance.
 
